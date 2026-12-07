@@ -1,0 +1,222 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Drama World</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #100d18;
+  color: white;
+  font-family: Arial, sans-serif;
+}
+
+header {
+  background: #191323;
+  padding: 22px 8%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.logo {
+  font-size: 27px;
+  font-weight: bold;
+  color: #d9a7ff;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin-left: 20px;
+  font-size: 14px;
+}
+
+.hero {
+  padding: 85px 8%;
+  text-align: center;
+  background: linear-gradient(135deg, #32194c, #100d18, #49204d);
+}
+
+.hero h1 {
+  font-size: 48px;
+  margin-bottom: 18px;
+}
+
+.hero p {
+  color: #d4c9df;
+  font-size: 17px;
+}
+
+.hero button {
+  margin-top: 25px;
+  padding: 13px 30px;
+  border: none;
+  border-radius: 25px;
+  background: #c58aff;
+  color: #160d20;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.section {
+  padding: 45px 8%;
+}
+
+.section h2 {
+  color: #d9a7ff;
+  margin-bottom: 25px;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(145px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  background: #211a2d;
+  border-radius: 14px;
+  overflow: hidden;
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-7px);
+}
+
+.poster {
+  height: 210px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 55px;
+  background: linear-gradient(145deg, #5d3278, #24182e);
+}
+
+.card:nth-child(2) .poster {
+  background: linear-gradient(145deg, #9b526d, #28172c);
+}
+
+.card:nth-child(3) .poster {
+  background: linear-gradient(145deg, #315d77, #171b32);
+}
+
+.card:nth-child(4) .poster {
+  background: linear-gradient(145deg, #956c42, #30202c);
+}
+
+.info {
+  padding: 15px;
+}
+
+.info h3 {
+  font-size: 16px;
+  margin-bottom: 8px;
+}
+
+.info p {
+  color: #c5b6d2;
+  font-size: 13px;
+}
+
+.about {
+  background: #191323;
+  text-align: center;
+  padding: 40px 8%;
+  line-height: 1.8;
+}
+
+footer {
+  text-align: center;
+  padding: 22px;
+  color: #a99bb5;
+  font-size: 13px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">✦ DRAMA WORLD</div>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#popular">Dramas</a>
+    <a href="#about">About</a>
+  </nav>
+</header>
+
+<section class="hero" id="home">
+  <h1>Welcome to Drama World</h1>
+  <p>Discover your next favorite Korean drama.</p>
+  <button onclick="document.getElementById('popular').scrollIntoView({behavior:'smooth'})">
+    Explore Dramas
+  </button>
+</section>
+
+<section class="section" id="popular">
+  <h2>✦ Popular Dramas</h2>
+
+  <div class="cards">
+
+    <div class="card">
+      <div class="poster">🌸</div>
+      <div class="info">
+        <h3>True Beauty</h3>
+        <p>Romance • Comedy</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="poster">🌙</div>
+      <div class="info">
+        <h3>Lovely Runner</h3>
+        <p>Romance • Fantasy</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="poster">✨</div>
+      <div class="info">
+        <h3>Queen of Tears</h3>
+        <p>Romance • Drama</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="poster">🦋</div>
+      <div class="info">
+        <h3>Business Proposal</h3>
+        <p>Comedy • Romance</p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<section class="about" id="about">
+  <h2>About Drama World</h2>
+  <p>
+    Drama World is a place for Korean drama lovers.
+    Discover interesting stories, explore popular dramas
+    and find your next favorite series.
+  </p>
+</section>
+
+<footer>
+  © 2026 Drama World. All rights reserved.
+</footer>
+
+</body>
+</html>
